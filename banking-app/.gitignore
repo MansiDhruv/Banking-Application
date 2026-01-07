@@ -1,0 +1,21 @@
+# Eclipse files
+.classpath
+.project
+.settings
+
+# Maven build folder
+target
+
+# Log files
+.log
+
+# IntelliJ files (if used)
+.iml
+.idea
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Others
+.tmp
